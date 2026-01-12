@@ -31,7 +31,13 @@
  */
 #include <stdio.h>
 #include <stdlib.h>
-#include <endian.h>
+
+#ifdef __APPLE__
+    #include <sys/endian.h>
+#else
+    #include <endian.h>
+#endif
+
 #include <getopt.h>
 #include <string.h>
 #include <stdbool.h>
